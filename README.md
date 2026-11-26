@@ -1,20 +1,18 @@
+# Hi, I'm Aswinkrishnan C 👋
 
+Flutter Developer with nearly 6 years of experience building cross-platform apps for Android, iOS, Windows, and Linux.
 
-# Hi, I'm Aswin krishnan c! 👋
-
-
-- 🔭 I’m currently working on Flutter ...
-- 🌱 I’m currently learning Node.js ...
-- 💬 Ask me about Flutter,Dart...
-- 📫 How to reach me:  https://www.linkedin.com/in/aswin-krishnan-c-58b858206 ...
--  Know about my experiences : https://www.linkedin.com/in/aswin-krishnan-c-58b858206
-- ⚡ Fun fact: The job of hand is writing code 💻, but my hobby is dancing🕺 ...
+- 🔭 Currently working on enterprise Flutter features at UST
+- 🌱 Currently learning Kotlin and Jetpack Compose, and exploring CI/CD with GitHub Actions
+- 💬 Ask me about Flutter, Dart, Riverpod, Bloc, and Clean Architecture
+- 📫 LinkedIn: https://www.linkedin.com/in/aswinkrishnan-c-58b858206/
+- 🚀 Published apps: Sportzy (100K+ downloads) and Manco on Google Play
+- ⚡ Fun fact: My job is writing code 💻, and my hobby is dancing 🕺
 
 ## 🛠 Skills
-Flutter, Dart , Firebase , GetX , Provider , MVVM , MVC , GIT ...
 
-
-
-
-
-
+**Flutter & Dart:** Flutter, Dart, Riverpod, Bloc, Cubit, Provider, GetX
+**Architecture:** Clean Architecture, MVVM, Repository Pattern, Dependency Injection
+**Backend & Data:** REST APIs, gRPC, WebSockets, Firebase, SQLite, Hive
+**Testing:** Flutter test (unit, widget, integration), mockito, mocktail
+**Tools:** Git, GitHub, Android Studio, VS Code, Xcode, Postman
